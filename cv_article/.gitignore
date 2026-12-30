@@ -1,0 +1,11 @@
+﻿*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.bak*
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pt
+fix_article.py
